@@ -19,7 +19,7 @@ const Contact = () => {
                 <div className="contact-icon">📧</div>
                 <div className="contact-detail">
                   <span>Email</span>
-                  <a href="mailto:231fa04f40@gmail.com">231fa04f40@gmail.com</a>
+                  <a href="mailto:kanhaiyasts21@gmail.com">kanhaiyasts21@gmail.com</a>
                 </div>
               </div>
               
@@ -35,7 +35,7 @@ const Contact = () => {
                 <div className="contact-icon">🔗</div>
                 <div className="contact-detail">
                   <span>LinkedIn</span>
-                  <a href="https://www.linkedin.com/in/kanhaiya-kumark/" target="_blank" rel="noreferrer">linkedin.com/in/kanhaiya-kumar</a>
+                  <a href="https://www.linkedin.com/in/kanhaiya-kumar-463977455/" target="_blank" rel="noreferrer">linkedin.com/in/kanhaiya-kumar-463977455/</a>
                 </div>
               </div>
             </div>
